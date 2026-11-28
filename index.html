@@ -1,0 +1,752 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SKKU Sunbae | Your First Week at SKKU</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --leaf:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20400%20400%22%3E%3Cg%20transform%3D%22translate%28220%20170%29%20rotate%2820%29%20scale%281.3%29%22%20fill%3D%22none%22%20stroke%3D%22%231B4D3E%22%20stroke-opacity%3D%220.1%22%20stroke-width%3D%222%22%3E%3Cpath%20d%3D%22M0%200C-30-5-74-30-82-70-54-98-18-104-4-84L0-64%204-84C18-104%2054-98%2082-70%2074-30%2030-5%200%200z%22%20fill%3D%22%231B4D3E%22%20fill-opacity%3D%220.03333333333333333%22/%3E%3Cpath%20d%3D%22M0%200v52M0-6L-40-70M0-6L40-70M0-6V-60%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28110%20300%29%20rotate%28-35%29%20scale%280.8%29%22%20fill%3D%22none%22%20stroke%3D%22%23C49A3A%22%20stroke-opacity%3D%220.18%22%20stroke-width%3D%222%22%3E%3Cpath%20d%3D%22M0%200C-30-5-74-30-82-70-54-98-18-104-4-84L0-64%204-84C18-104%2054-98%2082-70%2074-30%2030-5%200%200z%22%20fill%3D%22%23C49A3A%22%20fill-opacity%3D%220.06%22/%3E%3Cpath%20d%3D%22M0%200v52M0-6L-40-70M0-6L40-70M0-6V-60%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28320%20330%29%20rotate%2860%29%20scale%280.6%29%22%20fill%3D%22none%22%20stroke%3D%22%234C7A5E%22%20stroke-opacity%3D%220.12%22%20stroke-width%3D%222%22%3E%3Cpath%20d%3D%22M0%200C-30-5-74-30-82-70-54-98-18-104-4-84L0-64%204-84C18-104%2054-98%2082-70%2074-30%2030-5%200%200z%22%20fill%3D%22%234C7A5E%22%20fill-opacity%3D%220.04%22/%3E%3Cpath%20d%3D%22M0%200v52M0-6L-40-70M0-6L40-70M0-6V-60%22/%3E%3C/g%3E%3C/svg%3E");
+  --leaf-light:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20400%20400%22%3E%3Cg%20transform%3D%22translate%28220%20200%29%20rotate%2825%29%20scale%281.8%29%22%20fill%3D%22none%22%20stroke%3D%22%23E9C46A%22%20stroke-opacity%3D%220.35%22%20stroke-width%3D%222%22%3E%3Cpath%20d%3D%22M0%200C-30-5-74-30-82-70-54-98-18-104-4-84L0-64%204-84C18-104%2054-98%2082-70%2074-30%2030-5%200%200z%22%20fill%3D%22%23E9C46A%22%20fill-opacity%3D%220.11666666666666665%22/%3E%3Cpath%20d%3D%22M0%200v52M0-6L-40-70M0-6L40-70M0-6V-60%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%2890%20330%29%20rotate%28-40%29%20scale%280.8%29%22%20fill%3D%22none%22%20stroke%3D%22%238FB39A%22%20stroke-opacity%3D%220.4%22%20stroke-width%3D%222%22%3E%3Cpath%20d%3D%22M0%200C-30-5-74-30-82-70-54-98-18-104-4-84L0-64%204-84C18-104%2054-98%2082-70%2074-30%2030-5%200%200z%22%20fill%3D%22%238FB39A%22%20fill-opacity%3D%220.13333333333333333%22/%3E%3Cpath%20d%3D%22M0%200v52M0-6L-40-70M0-6L40-70M0-6V-60%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28330%2060%29%20rotate%2880%29%20scale%280.6%29%22%20fill%3D%22none%22%20stroke%3D%22%23E9C46A%22%20stroke-opacity%3D%220.3%22%20stroke-width%3D%222%22%3E%3Cpath%20d%3D%22M0%200C-30-5-74-30-82-70-54-98-18-104-4-84L0-64%204-84C18-104%2054-98%2082-70%2074-30%2030-5%200%200z%22%20fill%3D%22%23E9C46A%22%20fill-opacity%3D%220.09999999999999999%22/%3E%3Cpath%20d%3D%22M0%200v52M0-6L-40-70M0-6L40-70M0-6V-60%22/%3E%3C/g%3E%3C/svg%3E");
+  --forest:#123B2F; --pine:#1B4D3E; --moss:#4C7A5E; --sage:#8FB39A; --mint:#E4EEE6; --mist:#F2F6F1; --paper:#FBFCF9;
+  --gold:#C49A3A; --gold-soft:#F5ECD6; --yellow:#E9C46A;
+  --ink:#17261F; --text:#3E5047; --muted:#6B7C72; --line:#DCE5DD;
+  --r-sm:10px; --r:16px; --r-lg:24px;
+  --shadow:0 1px 2px rgba(18,59,47,.05),0 8px 24px rgba(18,59,47,.06);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,"Noto Sans KR",system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;-webkit-font-smoothing:antialiased;
+  background-image:var(--leaf),var(--leaf);background-repeat:no-repeat;background-attachment:fixed;
+  background-size:420px,320px;background-position:right -120px top 140px,left -110px bottom -60px}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+a{color:var(--pine)}
+.ko{font-family:"Noto Sans KR",Inter,sans-serif}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.hidden{display:none!important}
+
+/* Header */
+.header{position:sticky;top:0;z-index:50;background:rgba(251,252,249,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;padding:12px 0 8px}
+.brand{display:flex;align-items:center;gap:10px;background:none;border:0;padding:0;text-align:left}
+.brand-mark{width:34px;height:34px;border-radius:10px;background:var(--pine);display:grid;place-items:center}
+.brand-name{font-weight:700;font-size:16px;color:var(--forest);letter-spacing:-.01em}
+.brand-sub{white-space:nowrap;font-size:11px;color:var(--muted);margin-top:-2px}
+.nav{order:3;width:100%;display:flex;gap:2px;margin:0 -4px;overflow-x:auto;scrollbar-width:none}
+.nav::-webkit-scrollbar{display:none}
+.nav button{white-space:nowrap;background:none;border:0;border-radius:999px;padding:8px 13px;font-size:13px;font-weight:500;color:var(--text)}
+.nav button:hover{background:var(--mint);color:var(--forest)}
+.nav button.active{background:var(--mint);color:var(--forest);font-weight:600}
+.nav .nav-tools{background:var(--pine);color:#fff}
+.nav .nav-tools:hover,.nav .nav-tools.active{background:var(--forest);color:#fff}
+.search{position:relative;width:260px;flex-shrink:0;margin-left:auto}
+.search input{width:100%;border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 14px 8px 34px;font-size:13px}
+.search svg{position:absolute;left:12px;top:50%;transform:translateY(-50%)}
+.results{position:absolute;right:0;top:44px;width:320px;background:#fff;border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);padding:6px;max-height:360px;overflow:auto}
+.results button{display:block;width:100%;text-align:left;background:none;border:0;border-radius:var(--r-sm);padding:9px 12px}
+.results button:hover{background:var(--mist)}
+.results small{display:block;font-size:11px;color:var(--muted)}
+.results strong{font-size:13px;color:var(--forest);font-weight:600}
+.results p{margin:8px 12px;font-size:13px;color:var(--muted)}
+
+main{min-height:70vh;padding:32px 0 72px}
+.crumbs{font-size:12px;color:var(--muted);margin-bottom:22px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.crumbs button{background:none;border:0;padding:0;color:var(--moss);font-size:12px}
+.crumbs button:hover{text-decoration:underline}
+
+/* Type */
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--moss)}
+.eyebrow::before{content:"";width:18px;height:2px;background:var(--gold);border-radius:2px}
+h1,h2,h3,h4{margin:0;letter-spacing:-.015em;color:var(--forest)}
+.page-title{font-size:clamp(28px,4vw,40px);font-weight:700;line-height:1.15;margin:10px 0 12px}
+.lead{font-size:16px;color:var(--text);max-width:680px;margin:0}
+.section{margin-top:44px}
+.section-title{font-size:19px;font-weight:600;margin-bottom:16px}
+p{margin:0}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;border-radius:var(--r-lg);background:linear-gradient(140deg,var(--forest) 0%,var(--pine) 55%,#2A6650 100%);color:#fff;padding:72px 56px 64px}
+.hero::after{content:"";position:absolute;right:-60px;top:-40px;width:440px;height:440px;background:var(--leaf-light) no-repeat center/contain;opacity:.9;pointer-events:none}
+.hero-inner{position:relative;z-index:1;max-width:640px}
+.hero .eyebrow{color:var(--yellow)}
+.hero h1{color:#fff;font-size:clamp(34px,5.4vw,58px);line-height:1.06;font-weight:700;margin:16px 0 20px;letter-spacing:-.03em}
+.hero h1 em{font-style:normal;color:var(--yellow)}
+.hook{font-size:17px;color:rgba(255,255,255,.86);max-width:560px}
+.hero-actions{display:flex;gap:12px;margin-top:32px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;border-radius:999px;border:1px solid transparent;padding:11px 20px;font-size:14px;font-weight:600;transition:background .15s,transform .15s}
+.btn:active{transform:translateY(1px)}
+.btn-gold{background:var(--yellow);color:var(--forest)}
+.btn-gold:hover{background:#F0D182}
+.btn-ghost{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.3);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.15)}
+.btn-primary{background:var(--pine);color:#fff}
+.btn-primary:hover{background:var(--forest)}
+.btn-line{background:#fff;border-color:var(--line);color:var(--forest)}
+.btn-line:hover{background:var(--mist)}
+.btn-sm{padding:7px 14px;font-size:13px}
+
+/* Week path */
+.week{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.step{position:relative;text-align:left;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px;transition:border-color .15s,box-shadow .15s,transform .15s}
+.step:hover{border-color:var(--sage);box-shadow:var(--shadow);transform:translateY(-2px)}
+.step-num{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--gold-soft);color:#8A6A1F;font-size:13px;font-weight:700}
+.step h3{font-size:16px;font-weight:600;margin:14px 0 6px}
+.step p{font-size:14px;color:var(--text)}
+.step .go{margin-top:14px;font-size:13px;font-weight:600;color:var(--moss)}
+.quote{margin-top:44px;border-left:3px solid var(--gold);padding:6px 0 6px 20px;font-size:18px;color:var(--forest);font-weight:500;max-width:720px}
+
+/* Cards */
+.grid{display:grid;gap:16px}
+.g2{grid-template-columns:repeat(2,1fr)} .g3{grid-template-columns:repeat(3,1fr)} .g4{grid-template-columns:repeat(4,1fr)}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px}
+.card h3{font-size:16px;font-weight:600;margin-bottom:6px}
+.card p{font-size:14px;color:var(--text)}
+.card-link{text-align:left;width:100%;transition:border-color .15s,box-shadow .15s,transform .15s}
+.card-link:hover{border-color:var(--sage);box-shadow:var(--shadow);transform:translateY(-2px)}
+.icon{width:40px;height:40px;border-radius:12px;background:var(--mint);display:grid;place-items:center;margin-bottom:14px}
+.more{display:inline-block;margin-top:12px;font-size:13px;font-weight:600;color:var(--moss)}
+.tag{display:inline-block;font-size:11px;font-weight:600;color:var(--moss);background:var(--mist);border-radius:999px;padding:3px 10px}
+
+/* Hub header */
+.hub-head{display:grid;grid-template-columns:1.4fr 1fr;gap:32px;align-items:center;margin-bottom:32px}
+.art{border-radius:var(--r-lg);background:var(--mint);aspect-ratio:16/10;overflow:hidden;display:grid;place-items:center}
+.art svg{width:100%;height:100%}
+
+/* Guide page */
+.guide{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:40px;align-items:start}
+.guide-body > * + *{margin-top:28px}
+.aside{position:sticky;top:128px;display:flex;flex-direction:column;gap:14px}
+.aside .card{padding:18px}
+.aside h4{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-bottom:10px}
+.aside ul{list-style:none;padding:0;margin:0}
+.aside li button{background:none;border:0;padding:6px 0;text-align:left;font-size:13px;color:var(--text);width:100%}
+.aside li button:hover,.aside li button.cur{color:var(--forest);font-weight:600}
+.key{background:var(--mist);border-radius:var(--r);padding:22px 24px}
+.key h3{font-size:15px;margin-bottom:10px}
+.key ul{margin:0;padding-left:18px;font-size:14px;color:var(--text)}
+.key li+li{margin-top:6px}
+.steps{list-style:none;padding:0;margin:0;counter-reset:s}
+.steps li{position:relative;padding:0 0 18px 44px;font-size:14px;color:var(--text)}
+.steps li::before{counter-increment:s;content:counter(s);position:absolute;left:0;top:-2px;width:28px;height:28px;border-radius:50%;background:var(--pine);color:#fff;font-size:12px;font-weight:600;display:grid;place-items:center}
+.steps li::after{content:"";position:absolute;left:13.5px;top:30px;bottom:4px;width:1px;background:var(--line)}
+.steps li:last-child::after{display:none}
+.steps strong{display:block;color:var(--forest);font-weight:600;margin-bottom:2px}
+.phrase{background:#fff;border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:var(--r-sm);padding:16px 18px}
+.phrase .k{font-family:"Noto Sans KR";font-size:17px;font-weight:500;color:var(--forest)}
+.phrase .e{font-size:13px;color:var(--muted);margin-top:4px}
+.scenario{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.scenario .q{background:var(--forest);color:#fff;padding:14px 20px;font-size:14px}
+.scenario .q b{color:var(--yellow);font-weight:600;margin-right:6px}
+.scenario .a{padding:16px 20px;font-size:14px;color:var(--text)}
+.note{display:flex;gap:12px;background:var(--gold-soft);border-radius:var(--r);padding:16px 18px;font-size:13px;color:#5C4A1F}
+.note b{color:#5C4A1F}
+details.faq{border-bottom:1px solid var(--line)}
+details.faq summary{list-style:none;cursor:pointer;padding:14px 0;font-weight:600;font-size:14px;color:var(--forest);display:flex;justify-content:space-between;gap:12px}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"+";color:var(--moss);font-weight:400;font-size:18px;line-height:1}
+details.faq[open] summary::after{content:"–"}
+details.faq p{padding:0 0 16px;font-size:14px;color:var(--text)}
+.pager{display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding-top:24px}
+.pager button{background:none;border:0;text-align:left;padding:0}
+.pager small{display:block;font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+.pager span{font-size:14px;font-weight:600;color:var(--forest)}
+.pager .next{text-align:right;margin-left:auto}
+table.t{width:100%;border-collapse:collapse;font-size:14px}
+table.t th,table.t td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--line)}
+table.t th{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:600;background:var(--mist)}
+table.t td:first-child{font-weight:600;color:var(--forest);white-space:nowrap}
+.tbl{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+
+/* Directory */
+.dir-group + .dir-group{margin-top:32px}
+.dir-group h3{font-size:13px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);font-weight:600;margin-bottom:10px}
+.row{display:flex;align-items:center;justify-content:space-between;gap:16px;width:100%;text-align:left;background:#fff;border:1px solid var(--line);border-radius:var(--r-sm);padding:14px 18px;margin-bottom:8px}
+.row:hover{border-color:var(--sage)}
+.row strong{font-size:14px;color:var(--forest);font-weight:600}
+.row small{display:block;font-size:13px;color:var(--muted)}
+
+/* Tools */
+.tabs{display:inline-flex;gap:4px;background:var(--mist);border:1px solid var(--line);border-radius:999px;padding:4px;margin:24px 0;flex-wrap:wrap}
+.tabs button{border:0;background:none;border-radius:999px;padding:9px 18px;font-size:13px;font-weight:600;color:var(--text)}
+.tabs button[aria-selected="true"]{background:var(--pine);color:#fff;box-shadow:0 1px 3px rgba(0,0,0,.1)}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);padding:32px}
+.panel-head{margin-bottom:24px}
+.panel-head h2{font-size:22px;font-weight:700;margin-bottom:6px}
+.panel-head p{font-size:14px;color:var(--text);max-width:680px}
+.builder{display:grid;grid-template-columns:1fr 1.1fr;gap:28px}
+.field{margin-bottom:14px}
+.field label{display:block;font-size:12px;font-weight:600;color:var(--text);margin-bottom:6px}
+.field input,.field select{width:100%;border:1px solid var(--line);background:var(--paper);border-radius:var(--r-sm);padding:10px 12px;font-size:14px}
+.field input:focus,.field select:focus{outline:none;border-color:var(--moss);background:#fff;box-shadow:0 0 0 3px var(--mint)}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.output{background:var(--mist);border-radius:var(--r);padding:20px;display:flex;flex-direction:column;gap:12px}
+.out-head{display:flex;justify-content:space-between;align-items:center}
+.out-head span,.out-label{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.out-box{background:#fff;border:1px solid var(--line);border-radius:var(--r-sm);padding:12px 14px;font-family:"Noto Sans KR";font-size:14px;color:var(--ink)}
+.out-subject{font-weight:600;color:var(--forest)}
+textarea.out-box{width:100%;min-height:340px;resize:vertical;line-height:1.75}
+.tip{font-size:13px;color:#5C4A1F;background:var(--gold-soft);border-radius:var(--r-sm);padding:10px 14px}
+.copied{background:var(--mint)!important;border-color:var(--moss)!important;color:var(--forest)!important}
+
+.intro-box{background:var(--mist);border-radius:var(--r);padding:18px 22px;margin-bottom:22px;font-size:14px;color:var(--text)}
+.intro-box strong{color:var(--forest)}
+.phrases{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:start}
+.pc{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:20px;display:flex;flex-direction:column;gap:10px}
+.pc-top{display:flex;justify-content:space-between;align-items:center}
+.icon-btn{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);background:#fff;display:grid;place-items:center}
+.icon-btn:hover{background:var(--mint);border-color:var(--sage)}
+.pc .k{font-family:"Noto Sans KR";font-size:20px;font-weight:700;color:var(--forest);line-height:1.3}
+.pc .rom{font-size:12px;color:var(--muted)}
+.pc .mean{font-size:14px;color:var(--text)}
+.pc .copy{margin-top:auto}
+.pc details{border-top:1px solid var(--line);padding-top:10px}
+.pc summary{cursor:pointer;font-size:13px;font-weight:600;color:var(--moss)}
+.ub{margin-top:10px}
+.ub span{display:block;font-size:10px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+.ub p{font-size:13px;color:var(--text)}
+.ub .ex{font-family:"Noto Sans KR";font-size:15px;font-weight:500;color:var(--forest);background:var(--mist);border-radius:var(--r-sm);padding:10px 12px}
+
+.quiz{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.qc{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.qc .qn{font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
+.qc h3{font-size:15px;font-weight:600;margin:6px 0 14px;line-height:1.45}
+.opt{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:#fff;border:1px solid var(--line);border-radius:var(--r-sm);padding:10px 12px;margin-bottom:8px;font-size:14px}
+.opt:hover{border-color:var(--sage)}
+.opt .l{flex-shrink:0;width:26px;height:26px;border-radius:50%;background:var(--mist);display:grid;place-items:center;font-size:12px;font-weight:700;color:var(--forest)}
+.opt.right{border-color:var(--moss);background:var(--mint)}
+.opt.right .l{background:var(--pine);color:#fff}
+.opt.wrong{border-color:#D9B9A8;background:#FBF1EC}
+.opt.wrong .l{background:#B5694A;color:#fff}
+.opt:disabled{cursor:default}
+.fb{font-size:13px;margin-top:6px;padding:10px 12px;border-radius:var(--r-sm);background:#fff;border:1px solid var(--line);color:var(--text)}
+.score{margin-top:20px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;background:var(--forest);color:#fff;border-radius:var(--r);padding:20px 24px}
+.score b{font-size:28px;color:var(--yellow)}
+.score p{font-size:14px;color:rgba(255,255,255,.85)}
+.score .btn-ghost{padding:8px 16px;font-size:13px}
+.check{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);border-radius:var(--r-sm);padding:12px 14px;margin-bottom:8px;font-size:14px;cursor:pointer}
+.check input{width:18px;height:18px;accent-color:var(--pine)}
+.check .tag{margin-left:auto}
+.bar{height:6px;background:var(--mist);border-radius:6px;overflow:hidden;margin:10px 0 16px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--moss),var(--yellow));width:0;transition:width .3s}
+
+/* Footer */
+footer{background:var(--forest);color:rgba(255,255,255,.75);padding:36px 0;font-size:13px}
+.foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
+footer strong{color:#fff;font-weight:600}
+footer .gold{color:var(--yellow)}
+
+@media (max-width:960px){
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .guide{grid-template-columns:1fr}
+  .aside{position:static}
+  .builder{grid-template-columns:1fr}
+  .phrases{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:680px){
+  .wrap{padding:0 16px}
+  .brand-sub{display:none}
+  .hero{padding:48px 24px}
+  .hero::after{width:260px;height:260px;right:-80px;top:-40px;opacity:.6}
+  .week,.g2,.g3,.g4,.quiz,.phrases,.hub-head{grid-template-columns:1fr}
+  .search{width:150px}
+  .results{width:calc(100vw - 32px)}
+  .panel{padding:20px}
+  .f2{grid-template-columns:1fr}
+}
+@media print{.header,footer,.aside,.pager{display:none}body{background:none}}
+</style>
+</head>
+<body>
+<header class="header">
+  <div class="wrap header-row">
+    <button class="brand" type="button" data-go="home" aria-label="SKKU Sunbae home">
+      <span class="brand-mark"><svg width="20" height="20" viewBox="0 0 200 200"><path d="M100 128C70 123 26 98 18 58 46 30 82 24 96 44l4 20 4-20c14-20 50-14 78 14-8 40-52 65-82 70z" fill="#E9C46A"/><path d="M100 128v58" stroke="#E9C46A" stroke-width="10" stroke-linecap="round"/></svg></span>
+      <span><span class="brand-name">SKKU Sunbae</span><br><span class="brand-sub">Campus guide for international freshmen</span></span>
+    </button>
+    <nav class="nav" aria-label="Main">
+      <button type="button" data-go="home">Home</button>
+      <button type="button" data-go="guides">All Guides</button>
+      <button type="button" data-go="hub-academic">Academics</button>
+      <button type="button" data-go="hub-social">Social Life</button>
+      <button type="button" data-go="hub-life">Life &amp; Wellness</button>
+      <button type="button" data-go="hub-navigator">Campus Navigator</button>
+      <button type="button" class="nav-tools" data-go="tools">Tools</button>
+    </nav>
+    <div class="search">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#6B7C72" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <input id="searchInput" type="search" placeholder="Search guides" aria-label="Search guides" autocomplete="off">
+      <div id="results" class="results hidden"></div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <div id="crumbs" class="crumbs"></div>
+
+    <!-- HOME -->
+    <section id="view-home" class="view">
+      <div class="hero">
+        <div class="hero-inner">
+          <span class="eyebrow">Your First Week at SKKU</span>
+          <h1>You don’t need to know everything.<br><em>You need somewhere to start.</em></h1>
+          <p class="hook">You’ve just arrived at SKKU. You need to email a professor, you’re unsure how to address them in Korean, and you’re still figuring out campus life. Start here.</p>
+          <div class="hero-actions">
+            <button class="btn btn-gold" type="button" data-go="tools" data-tab="builder">Write your first email →</button>
+            <button class="btn btn-ghost" type="button" data-go="guides">Browse all guides</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="section">
+        <span class="eyebrow">A first-week path</span>
+        <h2 class="section-title" style="margin-top:8px">Three steps for one common situation: contacting a professor</h2>
+        <div class="week">
+          <button class="step" type="button" data-go="tools" data-tab="builder">
+            <span class="step-num">1</span>
+            <h3>Write the email</h3>
+            <p>Choose your situation, enter your details, and get a polite Korean subject line and message to review and copy.</p>
+            <div class="go">Email builder →</div>
+          </button>
+          <button class="step" type="button" data-go="tools" data-tab="phrases">
+            <span class="step-num">2</span>
+            <h3>Speak in person</h3>
+            <p>Learn what to say when you meet your professor, with usage notes, examples, audio, and one-click copy.</p>
+            <div class="go">Korean phrase cheat sheet →</div>
+          </button>
+          <button class="step" type="button" data-go="tools" data-tab="quiz">
+            <span class="step-num">3</span>
+            <h3>Check your readiness</h3>
+            <p>Answer four quick questions about campus situations and see feedback for each answer.</p>
+            <div class="go">Readiness quiz →</div>
+          </button>
+        </div>
+      </div>
+
+      <div class="section">
+        <span class="eyebrow">Explore by topic</span>
+        <h2 class="section-title" style="margin-top:8px">Campus guidance in one place</h2>
+        <div class="grid g4" id="homeHubs"></div>
+      </div>
+
+      <p class="quote">These guides are helpful starting points. Relationships and settings shape how people communicate, so always follow your professor’s, department’s, or the university’s current instructions.</p>
+    </section>
+
+    <!-- DIRECTORY -->
+    <section id="view-guides" class="view hidden">
+      <span class="eyebrow">Complete index</span>
+      <h1 class="page-title">All guides</h1>
+      <p class="lead">Ten short guides grouped by topic. Each one explains what to expect, what to do, and what to say.</p>
+      <div class="section" id="directory"></div>
+    </section>
+
+    <!-- HUBS + GUIDES rendered here -->
+    <div id="dynamic"></div>
+
+    <!-- TOOLS -->
+    <section id="view-tools" class="view hidden">
+      <span class="eyebrow">Interactive tools</span>
+      <h1 class="page-title">Prepare for real campus situations</h1>
+      <p class="lead">Write a message, practise what to say, and check what you already know.</p>
+      <div class="tabs" role="tablist">
+        <button type="button" role="tab" id="tab-builder" aria-selected="true" data-tab-btn="builder">Email Builder</button>
+        <button type="button" role="tab" id="tab-phrases" aria-selected="false" data-tab-btn="phrases">Korean Phrase Cheat Sheet</button>
+        <button type="button" role="tab" id="tab-quiz" aria-selected="false" data-tab-btn="quiz">Readiness Quiz &amp; Checklist</button>
+      </div>
+
+      <!-- EMAIL BUILDER -->
+      <div class="panel" id="panel-builder" role="tabpanel">
+        <div class="panel-head">
+          <h2>Korean email &amp; message builder</h2>
+          <p>Instead of starting with a blank email, choose your situation and enter your details. The builder prepares a Korean subject line and message that you can review and copy.</p>
+        </div>
+        <div class="builder">
+          <div>
+            <div class="field">
+              <label for="msgScenario">Situation</label>
+              <select id="msgScenario">
+                <option value="prof_office">Professor: Requesting Office Hours Appointment</option>
+                <option value="prof_absence">Professor: Sickness / Medical Absence Notice</option>
+                <option value="prof_extension">Professor: Assignment Extension Request</option>
+                <option value="timple_intro">Team Project (팀플): KakaoTalk First Intro &amp; Task Claim</option>
+                <option value="timple_delay">Team Project (팀플): Late Work Delay Notice</option>
+                <option value="drinking_decline">Social / Hoesik: Polite Drinking Decline Message</option>
+              </select>
+            </div>
+            <div class="f2">
+              <div class="field"><label for="inputRecipient">Target name / title</label><input id="inputRecipient" type="text" value="Kim Min-soo 교수님"></div>
+              <div class="field"><label for="inputCourse">Course / context</label><input id="inputCourse" type="text" value="Global Business Ethics"></div>
+            </div>
+            <div class="f2">
+              <div class="field"><label for="inputStudentName">Student name</label><input id="inputStudentName" type="text" value="Alex Smith"></div>
+              <div class="field"><label for="inputStudentId">Student ID (학번)</label><input id="inputStudentId" type="text" value="2026310982"></div>
+            </div>
+            <div class="field"><label for="inputReason">Specific detail / reason</label><input id="inputReason" type="text" value="Questions about the course assignment"></div>
+            <div class="tip" style="margin-top:6px">Send professor emails from your official SKKU account, and read the message before sending. Replace any English details with Korean if you can.</div>
+          </div>
+          <div class="output">
+            <div class="out-head"><span>Generated Korean text</span><button class="btn btn-line btn-sm" type="button" id="copyOutput">Copy Output</button></div>
+            <div id="subjectWrap"><div class="out-label" style="margin-bottom:6px">Subject line</div><div class="out-box out-subject" id="outputSubject"></div></div>
+            <div><div class="out-label" style="margin-bottom:6px">Message body</div><textarea class="out-box" id="outputBody" readonly></textarea></div>
+            <div class="tip" id="outputTip"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PHRASES -->
+      <div class="panel hidden" id="panel-phrases" role="tabpanel">
+        <div class="panel-head">
+          <h2>Essential Korean campus phrases</h2>
+          <p>The phrase sheet does not just show an expression. It explains the situation, who to use it with, and an example. Listen to the Korean and copy the original phrase.</p>
+        </div>
+        <div class="intro-box"><strong>Start with the situation, not just the translation.</strong> A professor, a student you have just met, and a close friend may expect different levels of formality. The copy button copies the phrase only—not the example or usage note.</div>
+        <div class="phrases" id="phraseGrid"></div>
+      </div>
+
+      <!-- QUIZ -->
+      <div class="panel hidden" id="panel-quiz" role="tabpanel">
+        <div class="panel-head">
+          <h2>How ready are you for campus life at SKKU?</h2>
+          <p>A fun readiness check: four quick questions, A, B, or C. Four questions cannot measure everything, but each answer comes with a short explanation.</p>
+        </div>
+        <div class="quiz" id="quiz"></div>
+        <div class="score">
+          <div><div class="out-label" style="color:rgba(255,255,255,.6)">Your readiness score</div><p id="quizFeedback">Answer all four questions to see your result.</p></div>
+          <div style="display:flex;align-items:center;gap:16px"><b id="quizScore">0 / 4</b><button class="btn btn-ghost" type="button" id="quizReset">Try again</button></div>
+        </div>
+        <div class="section">
+          <h2 class="section-title" style="margin-bottom:4px">First-month checklist</h2>
+          <p style="font-size:14px;color:var(--text)">Your progress is saved in this browser.</p>
+          <div class="bar"><i id="checkBar"></i></div>
+          <div id="checklist"></div>
+          <p id="checkCount" style="font-size:13px;color:var(--muted);margin-top:6px"></p>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div><strong>SKKU Sunbae</strong> · A starting point for international freshmen at Sungkyunkwan University</div>
+    <div>Student project · Not an official SKKU website · <span class="gold">Always confirm current rules with official SKKU offices</span></div>
+  </div>
+</footer>
+<script>
+(function(){
+"use strict";
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+/* ---------- Illustrations ---------- */
+const leaf = (x,y,s,r,fill,op) => `<g transform="translate(${x} ${y}) rotate(${r}) scale(${s})" opacity="${op}"><path d="M0 0C-30-5-74-30-82-70-54-98-18-104-4-84L0-64 4-84C18-104 54-98 82-70 74-30 30-5 0 0z" fill="${fill}"/><path d="M0 0v52" stroke="${fill}" stroke-width="6" stroke-linecap="round"/></g>`;
+const ART = {
+  academic:`<svg viewBox="0 0 400 250"><rect width="400" height="250" fill="#E4EEE6"/>${leaf(330,70,.7,25,'#C49A3A',.35)}<rect x="70" y="60" width="200" height="140" rx="14" fill="#fff"/><rect x="70" y="60" width="200" height="34" rx="14" fill="#1B4D3E"/><rect x="70" y="80" width="200" height="14" fill="#1B4D3E"/><circle cx="92" cy="77" r="5" fill="#E9C46A"/><rect x="92" y="114" width="120" height="8" rx="4" fill="#8FB39A"/><rect x="92" y="132" width="156" height="8" rx="4" fill="#DCE5DD"/><rect x="92" y="150" width="140" height="8" rx="4" fill="#DCE5DD"/><rect x="92" y="172" width="64" height="16" rx="8" fill="#E9C46A"/><path d="M240 150l70-40 10 20-70 40z" fill="#4C7A5E"/><path d="M240 150l10 20-16 4z" fill="#123B2F"/></svg>`,
+  social:`<svg viewBox="0 0 400 250"><rect width="400" height="250" fill="#E4EEE6"/>${leaf(70,80,.6,-20,'#C49A3A',.35)}<rect x="110" y="52" width="170" height="54" rx="20" fill="#fff"/><rect x="128" y="70" width="110" height="8" rx="4" fill="#8FB39A"/><rect x="128" y="84" width="70" height="8" rx="4" fill="#DCE5DD"/><rect x="170" y="120" width="170" height="54" rx="20" fill="#1B4D3E"/><rect x="188" y="138" width="120" height="8" rx="4" fill="#E9C46A"/><rect x="188" y="152" width="80" height="8" rx="4" fill="#4C7A5E"/><circle cx="100" cy="200" r="20" fill="#4C7A5E"/><circle cx="150" cy="205" r="16" fill="#8FB39A"/><circle cx="195" cy="208" r="13" fill="#C49A3A" opacity=".8"/></svg>`,
+  life:`<svg viewBox="0 0 400 250"><rect width="400" height="250" fill="#E4EEE6"/>${leaf(320,190,.7,200,'#C49A3A',.3)}<circle cx="200" cy="125" r="78" fill="#fff"/><path d="M200 168c-40-26-58-48-58-70 0-16 12-28 28-28 13 0 23 8 30 20 7-12 17-20 30-20 16 0 28 12 28 28 0 22-18 44-58 70z" fill="#1B4D3E"/><path d="M166 112h20l8-14 12 28 8-14h22" stroke="#E9C46A" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
+  navigator:`<svg viewBox="0 0 400 250"><rect width="400" height="250" fill="#E4EEE6"/>${leaf(80,190,.6,160,'#C49A3A',.3)}<rect x="150" y="34" width="100" height="182" rx="18" fill="#123B2F"/><rect x="160" y="52" width="80" height="140" rx="8" fill="#fff"/><rect x="170" y="64" width="60" height="10" rx="5" fill="#E9C46A"/><rect x="170" y="84" width="26" height="26" rx="6" fill="#8FB39A"/><rect x="204" y="84" width="26" height="26" rx="6" fill="#4C7A5E"/><rect x="170" y="118" width="26" height="26" rx="6" fill="#4C7A5E"/><rect x="204" y="118" width="26" height="26" rx="6" fill="#8FB39A"/><rect x="170" y="154" width="60" height="8" rx="4" fill="#DCE5DD"/><circle cx="300" cy="90" r="22" fill="#fff"/><path d="M300 76c-8 0-14 6-14 14 0 10 14 22 14 22s14-12 14-22c0-8-6-14-14-14z" fill="#1B4D3E"/></svg>`
+};
+const ICON = {
+  academic:'<path d="M3 9l9-5 9 5-9 5-9-5z"/><path d="M7 11v5c3 2 7 2 10 0v-5"/>',
+  social:'<path d="M4 5h16v10H9l-5 4z"/>',
+  life:'<path d="M12 20s-7-4.5-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.5-7 10-7 10z"/>',
+  navigator:'<circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/>'
+};
+const svgIcon = k => `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1B4D3E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${ICON[k]}</svg>`;
+
+/* ---------- Content ---------- */
+const HUBS = [
+  {id:'hub-academic', key:'academic', name:'Academics', title:'Academic life', blurb:'Professor emails, group projects (팀플), and how grades and grade reviews usually work.', intro:'Korean university classes often follow clear communication customs. These guides explain how to contact professors, work in teams, and ask questions about grades politely.'},
+  {id:'hub-social', key:'social', name:'Social Life', title:'Social life & culture', blurb:'Sunbae and hubae relationships, KakaoTalk group chats, and MT or dinner gatherings.', intro:'Student life in Korea has its own customs around seniority, group chats, and gatherings. Understanding them helps you join in comfortably—on your own terms.'},
+  {id:'hub-life', key:'life', name:'Life & Wellness', title:'Life & wellness', blurb:'Counseling support, culture shock, and the emergency numbers to save on your phone.', intro:'Adjusting to a new country takes time. Here is where to find support, what culture shock can feel like, and what to do in an emergency.'},
+  {id:'hub-navigator', key:'navigator', name:'Campus Navigator', title:'Campus navigator', blurb:'Kingo ID, GLS, i-Campus, Everytime, libraries, and international student services.', intro:'Most campus tasks happen online. These guides explain the main accounts and apps, and where to go for in-person help.'}
+];
+
+const GUIDES = [
+ {id:'professors', hub:'hub-academic', title:'Emailing professors & office hours', ko:'교수님께 메일 보내기', summary:'Address professors as 교수님, state your course and student ID early, and keep messages short and polite.',
+  intro:'Your first email to a professor sets the tone. Korean academic emails are usually formal and well structured: who you are, which class you are in, why you are writing, and a polite closing.',
+  key:['Address the professor as <b>교수님</b>, or <b class="ko">김 교수님께</b> (“Dear Professor Kim”) at the start of an email.','Put the course name, your name, and student ID (학번) in the subject line.','State one clear purpose. If you need a meeting, offer two or three time options.','Send from your official SKKU account and avoid late-night messages when possible.'],
+  steps:[['Subject line','[Course] Name (Student ID) – purpose. Example: [Global Business Ethics] Alex Smith (2026310982) – 면담 신청'],['Greeting & introduction','Greet the professor and introduce yourself with your course and student ID.'],['Purpose','Explain why you are writing in one or two sentences.'],['Request','Ask politely—for example, whether a time slot is available—and suggest options.'],['Closing','Thank the professor and sign off with your name + 드림 (“sent by”).']],
+  phrases:[['교수님, 질문이 있습니다.','Professor, I have a question.'],['면담을 신청드리고자 메일 드립니다.','I am writing to request a meeting.'],['바쁘신 와중에 읽어주셔서 감사합니다.','Thank you for reading this despite your busy schedule.']],
+  scenario:{q:'You haven’t received a reply after three days.',a:'Wait at least a few working days, then send one short, polite follow-up in the same email thread. Check the syllabus or i-Campus first—some professors prefer questions in class or during office hours.'},
+  faq:[['Can I write in English?','Many professors in English-taught courses are comfortable with English. A short Korean greeting is still a respectful touch. Follow the language the professor uses with the class.'],['What are office hours?','Times when a professor is available for student questions. Check your syllabus; many professors still prefer that you request an appointment by email first.']],
+  cta:{label:'Open the email builder',tab:'builder'}},
+ {id:'timple', hub:'hub-academic', title:'Group projects (팀플)', ko:'팀 프로젝트', summary:'Claim a clear role early, stay responsive in the team chat, and keep a record of your contributions.',
+  intro:'팀플 (team play) is the common word for group projects. They are frequent in Korean universities, and some courses include peer evaluation. The biggest concern teams have is 무임승차—free-riding.',
+  key:['Introduce yourself in the team chat soon after teams are formed.','Volunteer for a specific task early—research, slides, writing, or presenting.','Reply to schedule and file messages, even briefly, so your team knows you saw them.','Keep notes of who did what and when. It helps if questions come up later.'],
+  steps:[['First message','Greet the team and suggest a role you are comfortable with.'],['Kick-off meeting','Agree on roles, deadlines, and the tools you will use (KakaoTalk, Google Docs, Notion).'],['Check-ins','Share progress before internal deadlines, not on the due date.'],['Final review','Rehearse together and check the slides for consistency.']],
+  table:[['Role','What it usually involves'],['Researcher','Find sources, statistics, and case examples'],['Slide designer','Build clear, consistent slides and charts'],['Coordinator','Track tasks, notes, and deadlines'],['Presenter','Rehearse and deliver the final presentation']],
+  phrases:[['제가 자료 조사를 맡겠습니다.','I will take care of the research.'],['혹시 회의 가능한 시간 알려주실 수 있나요?','Could you tell me when you are available to meet?']],
+  scenario:{q:'You will miss an internal deadline.',a:'Tell the team before the deadline, apologise briefly, and give a specific new time. The email builder has a “Late Work Delay Notice” template for this.'},
+  faq:[['What if language is a barrier?','Say so early and pick a role that fits your strengths, such as English-language research or slide design. Teams usually appreciate honesty more than silence.']],
+  cta:{label:'Build a team intro message',tab:'builder'}},
+ {id:'grades', hub:'hub-academic', title:'Grades & grade review', ko:'성적 확인 및 이의신청', summary:'Many courses use relative grading. During the review period, ask politely for clarification rather than for a higher grade.',
+  intro:'Many SKKU courses use relative grading (상대평가), where grade distribution may be limited, while others use absolute grading (절대평가). Your syllabus explains how your course is assessed.',
+  key:['Read the syllabus to see how attendance, assignments, and exams are weighted.','Grades are checked through the university’s student information system (GLS).','There is usually a short grade-review window after grades are released—check the academic calendar.','Ask for a breakdown or clarification politely; avoid demanding a different grade.'],
+  steps:[['Check your grade','Look at your result as soon as grades are released.'],['Review the syllabus','Compare your result with the course’s grading criteria.'],['Write a polite question','Ask specifically which part you could improve or whether a score could be checked.'],['Respect the outcome','Thank the professor for their time, whatever the result.']],
+  phrases:[['성적 관련하여 여쭤보고 싶은 점이 있어 연락드렸습니다.','I am contacting you because I have a question about my grade.']],
+  scenario:{q:'Your grade is lower than you expected.',a:'Check the syllabus and your submitted work first. If something still seems unclear, email the professor within the review period, mention the specific assignment, and ask for clarification.'},
+  faq:[['Is relative grading used in every course?','No. Grading depends on the course and university regulations. The syllabus and the academic affairs office are the best places to confirm.']],
+  cta:{label:'Open the email builder',tab:'builder'}},
+ {id:'hierarchy', hub:'hub-social', title:'Sunbae & hubae', ko:'선배와 후배', summary:'Seniors (선배) and juniors (후배) are defined by entry year. Use polite speech until you agree otherwise.',
+  intro:'In Korean universities, students who entered before you are your 선배 (sunbae), and those who entered after you are your 후배 (hubae). Entry year (학번) can matter as much as age.',
+  key:['Use polite speech (존댓말) with 선배 until they suggest speaking casually (반말).','You can address a senior as <b class="ko">선배님</b>, or with their name: <b class="ko">민수 선배</b>.','Seniors sometimes treat juniors to meals (밥약). A sincere “잘 먹었습니다” afterwards is appreciated.','The relationship goes both ways: seniors often give advice on classes and campus life.'],
+  phrases:[['선배님, 수강 신청에 대해 여쭤봐도 될까요?','May I ask you about course registration?'],['말 편하게 하셔도 돼요.','Please feel free to speak casually with me.']],
+  scenario:{q:'A senior you just met is younger than you.',a:'In a school setting, entry year often sets the relationship. Start politely; many students agree to speak casually once they get to know each other.'},
+  faq:[['Do international students have to follow this?','No one expects you to know every custom on day one. Showing basic respect and asking “How should I call you?” goes a long way.']],
+  cta:{label:'Practise these phrases',tab:'phrases'}},
+ {id:'kakaotalk', hub:'hub-social', title:'KakaoTalk group chats', ko:'단톡방 예절', summary:'Acknowledge announcements, keep replies relevant, and avoid late-night messages to group chats.',
+  intro:'KakaoTalk is Korea’s main messaging app. Departments, clubs, and teams communicate through group chats (단톡방), and organisers often expect a quick confirmation.',
+  key:['Reply to announcements with a short confirmation or reaction so organisers know you saw them.','Use your real name (and sometimes entry year) as your chat profile name in class or department chats.','Keep side conversations in private messages.','Avoid messaging large groups late at night unless it is urgent.'],
+  phrases:[['네, 확인했습니다!','Yes, I have checked it!'],['늦게 확인해서 죄송합니다.','Sorry for checking this late.']],
+  scenario:{q:'An announcement asks everyone to confirm attendance.',a:'Reply with your name and answer, for example: “알렉스 참석하겠습니다!” (“Alex will attend!”).'},
+  faq:[['What does “1” next to a message mean?','It shows how many people have not read the message yet.']],
+  cta:{label:'Practise chat phrases',tab:'phrases'}},
+ {id:'drinking', hub:'hub-social', title:'MT & gathering etiquette', ko:'MT · 회식 예절', summary:'MT and dinners help students bond. You can join fully without drinking alcohol.',
+  intro:'MT (membership training) is an overnight trip for a department or club, and 회식 or 뒤풀이 are group meals. They can include alcohol, but participation is about the group, not the drinks.',
+  key:['When a senior pours for you, hold your glass with two hands.','Some people turn their head slightly when drinking in front of seniors or professors.','You can always choose a soft drink. Saying no politely is completely acceptable.','Look out for one another and arrange a safe way home.'],
+  phrases:[['저는 술을 잘 못 마십니다.','I do not drink alcohol well.'],['음료수로 할게요.','I will have a soft drink.']],
+  scenario:{q:'Someone keeps offering you more to drink.',a:'Smile, keep your glass partly full, and repeat your answer calmly. If you feel pressured, it is fine to step away or leave.'},
+  faq:[['Do I have to go to MT?','No. It is a good way to meet people, but it is your choice.']],
+  cta:{label:'Build a polite decline message',tab:'builder'}},
+ {id:'counseling', hub:'hub-life', title:'Counseling support', ko:'학생상담', summary:'SKKU provides student counseling services. Check the official website for current languages and booking.',
+  intro:'Feeling homesick, stressed, or lonely is common in your first semester. The university’s student counseling center offers confidential support for enrolled students.',
+  key:['Counseling is for everyday difficulties too—not only for crises.','Sessions are confidential, within legal and safety limits.','Available languages and booking methods may change. Check the official counseling center page before booking.','Your department office or the international office can direct you if you are unsure where to start.'],
+  steps:[['Find the center','Search for SKKU student counseling on the official SKKU website.'],['Check details','Confirm the booking method, location, and supported languages.'],['Book a session','Request an appointment and mention your preferred language.']],
+  scenario:{q:'You are not sure your problem is “serious enough.”',a:'It doesn’t need to be. Talking to a counsellor early often makes things easier to manage.'},
+  faq:[['What if I need help immediately?','In an emergency, call 119 or 112 (see the emergency guide).']],
+  cta:null},
+ {id:'emergencies', hub:'hub-life', title:'Culture shock & emergencies', ko:'긴급 연락처', summary:'Know the stages of adjustment, and save 112, 119, and 1345 before you need them.',
+  intro:'Culture shock often moves through stages: excitement, frustration, gradual adjustment, and feeling at home. Knowing this helps you recognise it is normal.',
+  table:[['Number','Use it for'],['112','Police'],['119','Fire, ambulance, and medical emergencies'],['1345','Immigration Contact Center (visas and stays)'],['1330','Korea Travel Hotline (tourist information and interpretation)']],
+  key:['Save these numbers in your phone today.','You can ask for an interpreter when calling emergency services.','Keep your address in Korean on your phone so you can share it quickly.','Find your campus security contact on the official SKKU website.'],
+  phrases:[['도와주세요!','Please help me!'],['영어 할 수 있는 분 있나요?','Is there someone who speaks English?']],
+  scenario:{q:'You feel tired of everything after the first month.',a:'This is a common stage. Keep a routine, stay in touch with friends, and talk to the counseling center if it continues.'},
+  faq:[['Is 1345 an emergency number?','No. It is for immigration questions, such as visas and alien registration.']],
+  cta:null},
+ {id:'apps', hub:'hub-navigator', title:'Kingo ID, GLS & Everytime', ko:'킹고ID · 에브리타임', summary:'Your Kingo ID opens SKKU’s systems. Everytime is a separate student app for timetables and course reviews.',
+  intro:'Most academic tasks happen online. Set up your accounts in your first week so you are not locked out when classes begin.',
+  table:[['Platform','What it is for'],['Kingo ID','Your SKKU login for university systems'],['GLS','Student information: grades, registration-related records, and more'],['i-Campus','Course materials, announcements, and assignments'],['Everytime','Student-run app for timetables, course reviews, and boards (not official)']],
+  steps:[['Activate Kingo ID','Follow the instructions you received after admission.'],['Log in to GLS and i-Campus','Check that your courses appear.'],['Join Everytime','Verify your student status in the app.']],
+  scenario:{q:'Everytime and the official registration system show different things.',a:'Everytime is only for planning. Official course registration and course information come from the university’s systems.'},
+  faq:[['Are Everytime reviews reliable?','They are student opinions. Use them as one input, not as official information.']],
+  cta:null},
+ {id:'facilities', hub:'hub-navigator', title:'Libraries & global services', ko:'도서관 · 국제처', summary:'Use the library’s seat system for study space and the international office for visa and student support.',
+  intro:'SKKU has two campuses: Humanities & Social Sciences (Seoul) and Natural Sciences (Suwon). Each has its own libraries and offices.',
+  key:['Library seats are often reserved through the library’s seat system or app. Check the library website.','The international office supports international students with visas, alien registration, and adjustment.','Office hours and locations differ by campus—check the official website before visiting.','Bring your student ID and passport when visiting an office for official tasks.'],
+  steps:[['Find your campus','Confirm which campus your classes and offices are on.'],['Reserve a seat','Use the library seat system before exam periods fill up.'],['Ask for help','Email or visit the international office with your question and student ID.']],
+  scenario:{q:'You need to apply for or renew your residence card.',a:'Ask the international office for current guidance, and check HiKorea for official immigration information.'},
+  faq:[['Where do I check immigration rules?','HiKorea is the official government portal. The 1345 contact center can also help.']],
+  cta:null}
+];
+
+const PHRASES = [
+ {tag:'Professor Address', k:'교수님', rom:'gyo-su-nim', mean:'“Professor” — the respectful way to address a professor.', copy:'교수님', label:'Copy “교수님”', sit:'Addressing a professor', who:'Use this title when speaking or writing to a professor. 교수 means professor; 님 adds respect.', ex:'교수님, 질문이 있습니다.', exm:'Professor, I have a question.', keep:'In an email, 김 교수님께 means “Dear Professor Kim.” Follow your professor’s preference if they say otherwise.'},
+ {tag:'Senior Address', k:'선배님', rom:'seon-bae-nim', mean:'“Senior” — a respectful way to address an upperclassman.', copy:'선배님', label:'Copy “선배님”', sit:'Speaking to a more experienced student', who:'Use this for a student who entered your university, department, or group before you.', ex:'선배님, 수강 신청에 대해 여쭤봐도 될까요?', exm:'May I ask you about course registration?', keep:'Keep polite speech unless you both agree to speak casually.'},
+ {tag:'Kakao Confirmation', k:'네, 확인했습니다!', rom:'ne, hwa-gin-haet-seum-ni-da', mean:'“Yes, I have checked it!” — a standard group-chat reply.', copy:'네, 확인했습니다!', label:'Copy phrase', sit:'Acknowledging a message', who:'Use this in a team chat or direct message to confirm you have read an announcement or file.', ex:'네, 확인했습니다. 금요일까지 자료를 보내겠습니다.', exm:'Yes, I have checked it. I will send the materials by Friday.', keep:'확인했습니다 means you read it—add your next step if needed.'},
+ {tag:'Drinking Decline', k:'저는 술을 잘 못 마십니다.', rom:'jeo-neun su-reul jal mot ma-sim-ni-da', mean:'“I don’t drink alcohol well.” — a polite way to decline.', copy:'저는 술을 잘 못 마십니다.', label:'Copy phrase', sit:'Declining alcohol politely', who:'Use this at a gathering when you would prefer not to drink.', ex:'저는 술을 잘 못 마십니다. 음료수로 할게요.', exm:'I don’t drink alcohol well. I’ll have a soft drink.', keep:'If you never drink, you can say 저는 술을 마시지 않아요.'},
+ {tag:'Meal Appreciation', k:'잘 먹었습니다!', rom:'jal meo-geot-seum-ni-da', mean:'“Thank you for the meal!” — said after eating.', copy:'잘 먹었습니다!', label:'Copy phrase', sit:'Thanking someone after a meal', who:'Say this after eating to thank someone who treated you, hosted, or cooked.', ex:'선배님, 잘 먹었습니다. 감사합니다!', exm:'Thank you for the meal. Thank you!', keep:'Say 잘 먹겠습니다 before eating and 잘 먹었습니다 after.'},
+ {tag:'Class Apology', k:'늦어서 죄송합니다.', rom:'neu-jeo-seo joe-song-ham-ni-da', mean:'“I’m sorry for being late.” — a formal apology.', copy:'늦어서 죄송합니다.', label:'Copy phrase', sit:'Apologising for being late', who:'Use this formal apology when arriving late to class or a meeting.', ex:'교수님, 늦어서 죄송합니다.', exm:'Professor, I’m sorry I’m late.', keep:'Don’t interrupt the lecture—sit quietly and apologise after class if needed.'}
+];
+
+const QUIZ = [
+ {q:'How should you address your professor in an email?', o:['Hello Professor John','김민수 교수님께 (Dear Professor Kim Min-soo)','Min-soo Sunbae'], a:1, why:['First names alone feel too casual in a Korean academic email.','Correct. 교수님 with the family name (and 께 in writing) is respectful and standard.','선배 is for senior students, not professors.']},
+ {q:'What should you do when a senior (선배) pours you a drink?', o:['Hold the glass with two hands','Hold the glass with one hand and look away','Refuse without saying anything'], a:0, why:['Correct. Two hands shows respect—and you can always ask for a soft drink instead.','One hand can feel casual with a senior. Two hands is the polite habit.','Declining is fine, but say so politely, e.g. 저는 술을 잘 못 마십니다.']},
+ {q:'Which app do students commonly use for course reviews and timetables?', o:['KakaoTaxi','Everytime (에브리타임)','Naver Webtoon'], a:1, why:['KakaoTaxi is for calling taxis.','Correct. Everytime is a student-run app for timetables and reviews. Official registration happens through SKKU systems.','Naver Webtoon is for reading comics.']},
+ {q:'How can you avoid free-riding concerns in a group project (팀플)?', o:['Claim a specific task early','Wait until the deadline to be assigned a task','Leave the KakaoTalk chatroom'], a:0, why:['Correct. Taking a clear role early shows responsibility.','Waiting makes it look like you are not contributing.','Leaving the chat cuts you off from your team.']}
+];
+
+const CHECK = [['Activate Kingo ID and log in to GLS and i-Campus','Accounts'],['Verify your student status on Everytime','Apps'],['Check alien registration (ARC) steps with the international office','Visa'],['Join your department or class KakaoTalk chat','Social'],['Find your library and try the seat reservation system','Study'],['Save 112, 119, and 1345 in your phone','Safety']];
+
+/* ---------- Render: hubs & guides ---------- */
+const hubOf = id => HUBS.find(h => h.id === id);
+function hubCard(h){ return `<button class="card card-link" type="button" data-go="${h.id}"><div class="icon">${svgIcon(h.key)}</div><h3>${h.title}</h3><p>${h.blurb}</p><span class="more">Open guides →</span></button>`; }
+$('#homeHubs').innerHTML = HUBS.map(hubCard).join('');
+
+$('#directory').innerHTML = HUBS.map(h => `<div class="dir-group"><h3>${h.title}</h3>${GUIDES.filter(g=>g.hub===h.id).map(g=>`<button class="row" type="button" data-go="guide-${g.id}"><span><strong>${g.title}</strong> <span class="ko" style="font-size:13px;color:var(--muted)">· ${g.ko}</span><small>${g.summary}</small></span><span style="color:var(--moss)">→</span></button>`).join('')}</div>`).join('');
+
+let dyn = '';
+HUBS.forEach(h => {
+  const gs = GUIDES.filter(g => g.hub === h.id);
+  dyn += `<section id="view-${h.id}" class="view hidden">
+    <div class="hub-head"><div><span class="eyebrow">${h.name}</span><h1 class="page-title">${h.title}</h1><p class="lead">${h.intro}</p></div><div class="art">${ART[h.key]}</div></div>
+    <div class="grid ${gs.length===3?'g3':'g2'}">${gs.map(g=>`<button class="card card-link" type="button" data-go="guide-${g.id}"><span class="tag ko">${g.ko}</span><h3 style="margin-top:12px">${g.title}</h3><p>${g.summary}</p><span class="more">Read guide →</span></button>`).join('')}</div>
+  </section>`;
+});
+GUIDES.forEach((g, i) => {
+  const h = hubOf(g.hub), sib = GUIDES.filter(x => x.hub === g.hub);
+  const prev = GUIDES[i-1], next = GUIDES[i+1];
+  let b = `<p class="lead">${g.intro}</p>`;
+  if (g.key) b += `<div class="key"><h3>Key points</h3><ul>${g.key.map(k=>`<li>${k}</li>`).join('')}</ul></div>`;
+  if (g.table) b += `<div><h2 class="section-title">At a glance</h2><div class="tbl"><table class="t"><thead><tr>${g.table[0].map(c=>`<th>${c}</th>`).join('')}</tr></thead><tbody>${g.table.slice(1).map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div></div>`;
+  if (g.steps) b += `<div><h2 class="section-title">Step by step</h2><ol class="steps">${g.steps.map(s=>`<li><strong>${s[0]}</strong>${s[1]}</li>`).join('')}</ol></div>`;
+  if (g.phrases) b += `<div><h2 class="section-title">Useful Korean</h2><div class="grid g2">${g.phrases.map(p=>`<div class="phrase"><div class="k">${p[0]}</div><div class="e">${p[1]}</div></div>`).join('')}</div></div>`;
+  if (g.scenario) b += `<div class="scenario"><div class="q"><b>Scenario</b>${g.scenario.q}</div><div class="a">${g.scenario.a}</div></div>`;
+  if (g.faq) b += `<div><h2 class="section-title">Common questions</h2>${g.faq.map(f=>`<details class="faq"><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join('')}</div>`;
+  b += `<div class="note"><span>ⓘ</span><span><b>Check before you act.</b> Rules, offices, and systems can change. Confirm details on the official <a href="https://www.skku.edu/eng/" target="_blank" rel="noopener">SKKU website</a>${g.id==='facilities'||g.id==='emergencies'?' or <a href="https://www.hikorea.go.kr" target="_blank" rel="noopener">HiKorea</a>':''}.</span></div>`;
+  b += `<div class="pager">${prev?`<button type="button" data-go="guide-${prev.id}"><small>← Previous</small><span>${prev.title}</span></button>`:'<span></span>'}${next?`<button class="next" type="button" data-go="guide-${next.id}"><small>Next →</small><span>${next.title}</span></button>`:''}</div>`;
+  dyn += `<section id="view-guide-${g.id}" class="view hidden">
+    <span class="eyebrow">${h.name}</span><h1 class="page-title">${g.title}</h1>
+    <div class="guide"><div class="guide-body">${b}</div>
+    <aside class="aside"><div class="card"><h4>In this topic</h4><ul>${sib.map(s=>`<li><button type="button" class="${s.id===g.id?'cur':''}" data-go="guide-${s.id}">${s.title}</button></li>`).join('')}</ul></div>
+    ${g.cta?`<div class="card" style="background:var(--forest);border-color:var(--forest)"><h4 style="color:var(--yellow)">Try it</h4><p style="color:rgba(255,255,255,.85);font-size:14px;margin-bottom:14px">Put this guide into practice with an interactive tool.</p><button class="btn btn-gold btn-sm" type="button" data-go="tools" data-tab="${g.cta.tab}">${g.cta.label} →</button></div>`:''}
+    </aside></div>
+  </section>`;
+});
+$('#dynamic').innerHTML = dyn;
+
+/* ---------- Navigation ---------- */
+function crumbs(id){
+  const c = $('#crumbs');
+  if (id === 'home') { c.classList.add('hidden'); return; }
+  c.classList.remove('hidden');
+  let parts = ['<button type="button" data-go="home">Home</button>'];
+  if (id === 'guides') parts.push('<span>All guides</span>');
+  else if (id === 'tools') parts.push('<span>Tools</span>');
+  else if (id.startsWith('hub-')) parts.push(`<span>${hubOf(id).title}</span>`);
+  else { const g = GUIDES.find(x => 'guide-'+x.id === id), h = hubOf(g.hub);
+    parts.push(`<button type="button" data-go="${h.id}">${h.title}</button>`, `<span>${g.title}</span>`); }
+  c.innerHTML = parts.join('<span>/</span>');
+}
+function go(id, tab){
+  const v = document.getElementById('view-'+id) ? id : 'home';
+  document.querySelectorAll('.view').forEach(el => el.classList.add('hidden'));
+  document.getElementById('view-'+v).classList.remove('hidden');
+  const hubKey = v.startsWith('guide-') ? GUIDES.find(x=>'guide-'+x.id===v).hub : v;
+  document.querySelectorAll('.nav button').forEach(b => b.classList.toggle('active', b.dataset.go === hubKey));
+  crumbs(v);
+  if (v === 'tools') switchTab(tab || currentTab);
+  window.scrollTo(0,0);
+}
+document.addEventListener('click', e => {
+  const t = e.target.closest('[data-go]');
+  if (t) { e.preventDefault(); go(t.dataset.go, t.dataset.tab); $('#results').classList.add('hidden'); return; }
+  const tb = e.target.closest('[data-tab-btn]');
+  if (tb) switchTab(tb.dataset.tabBtn);
+  if (!e.target.closest('.search')) $('#results').classList.add('hidden');
+});
+
+/* ---------- Search ---------- */
+$('#searchInput').addEventListener('input', e => {
+  const q = e.target.value.trim().toLowerCase(), r = $('#results');
+  if (!q) { r.classList.add('hidden'); return; }
+  const hits = GUIDES.filter(g => (g.title+' '+g.ko+' '+g.summary+' '+g.intro).toLowerCase().includes(q));
+  const tools = [['Email builder','builder','email professor message'],['Korean phrase cheat sheet','phrases','korean phrase 교수님 선배님'],['Readiness quiz & checklist','quiz','quiz checklist ready']].filter(t => (t[0]+' '+t[2]).toLowerCase().includes(q));
+  r.innerHTML = (hits.length||tools.length) ? hits.map(g=>`<button type="button" data-go="guide-${g.id}"><small>${hubOf(g.hub).title}</small><strong>${g.title}</strong></button>`).join('') + tools.map(t=>`<button type="button" data-go="tools" data-tab="${t[1]}"><small>Tool</small><strong>${t[0]}</strong></button>`).join('') : '<p>No matching guides.</p>';
+  r.classList.remove('hidden');
+});
+
+/* ---------- Tabs ---------- */
+let currentTab = 'builder';
+function switchTab(k){
+  currentTab = k;
+  ['builder','phrases','quiz'].forEach(x => {
+    $('#panel-'+x).classList.toggle('hidden', x !== k);
+    $('#tab-'+x).setAttribute('aria-selected', String(x === k));
+  });
+}
+
+/* ---------- Clipboard & audio ---------- */
+function copyText(text, btn){
+  const done = () => { const o = btn.textContent; btn.textContent = 'Copied ✓'; btn.classList.add('copied'); setTimeout(()=>{ btn.textContent = o; btn.classList.remove('copied'); }, 1500); };
+  const legacy = () => { const ta = document.createElement('textarea'); ta.value = text; ta.setAttribute('readonly',''); ta.style.cssText='position:fixed;opacity:0;left:-9999px'; document.body.appendChild(ta); ta.select(); try{ if(document.execCommand('copy')) done(); }catch(err){} document.body.removeChild(ta); };
+  if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(text).then(done).catch(legacy); else legacy();
+}
+function speak(text){
+  try { if ('speechSynthesis' in window) { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(text); u.lang = 'ko-KR'; u.rate = .9; speechSynthesis.speak(u); } } catch(err){}
+}
+
+/* ---------- Email builder ---------- */
+const val = (id, d) => (document.getElementById(id).value.trim() || d);
+function buildMessage(){
+  const s = $('#msgScenario').value, r = val('inputRecipient','교수님'), c = val('inputCourse','수업'), n = val('inputStudentName','학생'), id = val('inputStudentId','학번'), why = val('inputReason','사유');
+  let sub = '', body = '', tip = '';
+  if (s === 'prof_office') { sub = `[${c}] ${n} (${id}) - 면담 신청 문의`;
+    body = `${r}께,\n\n안녕하세요, 교수님. 이번 학기 [${c}] 수업을 수강 중인 ${n} (${id})입니다.\n\n${why}에 관하여 조언을 구하고자 면담을 신청드리고자 메일 드립니다.\n\n이번 주에 교수님께서 가능하신 시간이 있으시다면 알려주시면 감사하겠습니다.\n\n바쁘신 와중에 읽어주셔서 감사합니다.\n\n${n} 드림`;
+    tip = 'Tip: Suggest two or three specific times when you are free to make scheduling easier.'; }
+  else if (s === 'prof_absence') { sub = `[${c}] ${n} (${id}) - 결석 사유 안내`;
+    body = `${r}께,\n\n안녕하세요, 교수님. [${c}] 수업을 수강 중인 ${n} (${id})입니다.\n\n${why}(으)로 인해 수업에 참석하지 못하게 되어 말씀드립니다.\n\n관련 증빙 서류를 첨부하였습니다. 놓친 수업 내용은 성실히 보완하겠습니다.\n\n감사합니다.\n\n${n} 드림`;
+    tip = 'Tip: Attach official documentation, such as a doctor’s note, if your course requires it.'; }
+  else if (s === 'prof_extension') { sub = `[${c}] ${n} (${id}) - 과제 제출 기한 연장 문의`;
+    body = `${r}께,\n\n안녕하세요, 교수님. [${c}] 수업을 수강 중인 ${n} (${id})입니다.\n\n과제를 준비하던 중 ${why}(으)로 인해 시간이 조금 더 필요한 상황입니다.\n\n혹시 과제 제출 기한을 연장해 주실 수 있을지 정중히 여쭙고자 연락드렸습니다.\n\n최선을 다해 제출하겠습니다. 감사합니다.\n\n${n} 드림`;
+    tip = 'Tip: Ask well before the deadline, not on the day it is due.'; }
+  else if (s === 'timple_intro') { sub = '';
+    body = `안녕하세요! [${c}] 팀플을 함께하게 된 ${n}입니다.\n\n이번 학기 잘 부탁드립니다. 저는 ${why} 역할을 맡고 싶습니다.\n\n열심히 참여하겠습니다. 잘 부탁드립니다!`;
+    tip = 'Tip: A friendly first message and a clear role help your team start well. Try entering a role, such as “자료 조사”, in the detail field.'; }
+  else if (s === 'timple_delay') { sub = '';
+    body = `팀원 여러분, 죄송합니다. 제가 맡은 부분을 작성하던 중 ${why}(으)로 인해 공유가 조금 늦어지고 있습니다.\n\n오늘 [시간]까지 마무리해서 공유드리겠습니다. 기다리게 해드려 죄송합니다!`;
+    tip = 'Tip: Replace [시간] with a specific time rather than giving a vague apology.'; }
+  else { sub = '';
+    body = `${r}, 오늘 불러주셔서 정말 감사합니다! 제가 술을 잘 못 마셔서 오늘은 음료수로 함께해도 괜찮을까요? 끝까지 즐겁게 함께하겠습니다!`;
+    tip = 'Tip: Showing that you enjoy the gathering makes declining alcohol easy and polite. Try “선배님” as the target name.'; }
+  $('#outputSubject').textContent = sub;
+  $('#subjectWrap').classList.toggle('hidden', !sub);
+  $('#outputBody').value = body;
+  $('#outputTip').textContent = tip;
+}
+['msgScenario','inputRecipient','inputCourse','inputStudentName','inputStudentId','inputReason'].forEach(id => {
+  document.getElementById(id).addEventListener('input', buildMessage);
+  document.getElementById(id).addEventListener('change', buildMessage);
+});
+$('#copyOutput').addEventListener('click', e => {
+  const sub = $('#outputSubject').textContent, body = $('#outputBody').value;
+  copyText(sub ? `제목: ${sub}\n\n${body}` : body, e.currentTarget);
+});
+
+/* ---------- Phrase sheet ---------- */
+const spk = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1B4D3E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5L6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 010 7M18.5 5.5a9 9 0 010 13"/></svg>';
+$('#phraseGrid').innerHTML = PHRASES.map((p,i) => `<div class="pc">
+  <div class="pc-top"><span class="tag">${p.tag}</span><button class="icon-btn" type="button" data-speak="${i}" aria-label="Listen to ${esc(p.k)}">${spk}</button></div>
+  <div><div class="k">${p.k}</div><div class="rom">${p.rom}</div></div>
+  <p class="mean">${p.mean}</p>
+  <details><summary>When and how to use this</summary>
+    <div class="ub"><span>Situation</span><p>${p.sit}</p></div>
+    <div class="ub"><span>Who / when</span><p>${p.who}</p></div>
+    <div class="ub"><span>Example</span><p class="ex">${p.ex}</p></div>
+    <div class="ub"><span>Meaning</span><p>${p.exm}</p></div>
+    <div class="ub"><span>Keep in mind</span><p>${p.keep}</p></div>
+  </details>
+  <button class="btn btn-line btn-sm copy" type="button" data-copy="${i}">${p.label}</button>
+</div>`).join('');
+$('#phraseGrid').addEventListener('click', e => {
+  const s = e.target.closest('[data-speak]'); if (s) speak(PHRASES[s.dataset.speak].k);
+  const c = e.target.closest('[data-copy]'); if (c) copyText(PHRASES[c.dataset.copy].copy, c);
+});
+
+/* ---------- Quiz ---------- */
+const answers = [null,null,null,null];
+function renderQuiz(){
+  $('#quiz').innerHTML = QUIZ.map((q,qi) => `<div class="qc"><div class="qn">Question ${qi+1}</div><h3>${q.q}</h3>
+    ${q.o.map((o,oi) => { const a = answers[qi]; let cls = ''; if (a !== null) { if (oi === q.a) cls = 'right'; else if (oi === a) cls = 'wrong'; }
+      return `<button class="opt ${cls}" type="button" data-q="${qi}" data-o="${oi}" ${a!==null?'disabled':''}><span class="l">${'ABC'[oi]}</span><span>${o}</span></button>`; }).join('')}
+    ${answers[qi]!==null?`<div class="fb">${q.why[answers[qi]]}</div>`:''}</div>`).join('');
+  const done = answers.filter(a=>a!==null).length, score = answers.filter((a,i)=>a===QUIZ[i].a).length;
+  $('#quizScore').textContent = `${score} / 4`;
+  $('#quizFeedback').textContent = done < 4 ? `${done} of 4 answered.` : score === 4 ? 'Excellent—you are ready for your first week. Keep the guides handy for new situations.' : score >= 2 ? 'A good start. Review the related guides to fill the gaps.' : 'No problem—that is what the guides are for. Start with the first-week path on the home page.';
+}
+$('#quiz').addEventListener('click', e => { const b = e.target.closest('[data-q]'); if (!b) return; answers[+b.dataset.q] = +b.dataset.o; renderQuiz(); });
+$('#quizReset').addEventListener('click', () => { answers.fill(null); renderQuiz(); });
+
+/* ---------- Checklist ---------- */
+let state = CHECK.map(() => false);
+try { const s = JSON.parse(localStorage.getItem('skku_sunbae_checklist')); if (Array.isArray(s) && s.length === CHECK.length) state = s.map(Boolean); } catch(err){}
+function renderCheck(){
+  $('#checklist').innerHTML = CHECK.map((c,i) => `<label class="check"><input type="checkbox" data-c="${i}" ${state[i]?'checked':''}><span>${c[0]}</span><span class="tag">${c[1]}</span></label>`).join('');
+  const n = state.filter(Boolean).length;
+  $('#checkCount').textContent = `${n} of ${CHECK.length} completed`;
+  $('#checkBar').style.width = (n / CHECK.length * 100) + '%';
+}
+$('#checklist').addEventListener('change', e => { const i = e.target.dataset.c; if (i === undefined) return; state[i] = e.target.checked; try { localStorage.setItem('skku_sunbae_checklist', JSON.stringify(state)); } catch(err){} renderCheck(); });
+
+/* ---------- Init ---------- */
+buildMessage(); renderQuiz(); renderCheck(); go('home');
+})();
+</script>
+</body>
+</html>
